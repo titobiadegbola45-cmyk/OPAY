@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@media(max-width:900px){
+    .maked{
+        width: 100%;
+        
+    }
+    .account{
+        justify-content: center;
+        padding: 0px;
+    }
+    .heroimage p{
+        display: none;
+    }
+    .about{
+        height: 250px;   
+    }
+    .link{
+        height: 20px;
+    }
+    .fa{
+        max-width: 100%;
+    }
+    .atm{
+        height: 50%;
+    }
+    .vid{
+        flex-wrap: wrap;
+    }
+}
+
+.ww{
+       text-align: start;
+       animation: cont 4.0s;
+       margin-left: 30px;
+       
+    }
+
+.sec{
+        height:50% ;
+        width: 50%;
+        
+    }
+
+    .pr{
+        color: #09B44D;
+        font-size: 30px;
+        
+    }
+
+.navlink {
+    display: flex;
+    gap: 50px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroimage {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.bcc{
+    color: #1F2B6C;
+}
+
+.about {
+    background-image: url(images/brooo.jpg);
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 0, 0, 0.282);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-align: start;
+}
+
+@keyframes cont {
+    from {
+        transform: translatey(-50px);
+    }
+
+    to {
+        transform: translatey(100px);
+    }
+}
+
+.we {
+    font-size: 50px;
+    color: white;
+    text-align: left;
+}
+
+.ew {
+    color: black;
+    line-height: 30px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.cbn {
+    margin-left: 70px;
+    margin-top: 80px;
+}
+
+.six {
+    gap: 10px;
+    display: flex;
+    margin-top: 80px;
+    width: 100%;
+    overflow-x: scroll;
+  
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+}
+
+.sixpics {
+    background-size: 250px;
+    width: 300px;
+    height: 400px;
+    padding: 5px;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    position: inherit;
+
+}
+
+.xis {
+    background-color: #09b44d3c;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 5px;
+    gap: 30px;
+    border-radius: 14px;
+    transition: 0.5s ease;
+}
+
+.xis:hover{
+    background-color:  #09B44D;
+}
+
+.so:hover{
+    color:green;
+}
+
+.xis h3 {
+    font-size: clamp(0.5rem, 3vw, 0.8rem);
+}
+
+.xis p {
+    font-size: clamp(0.2rem, 3vw, 0.7rem);
+    text-align: left;
+    width: 100%;
+
+}
+
+.sixIMG{
+    display: flex;
+    justify-content: right;
+    margin-bottom: -30px;
+    z-index:1 ;
+}
+
+
+
+.heroimage a{
+    text-decoration: none;
+}
+
+
+.os {
+    color: #1F2B6C;
+    margin-left: 50px;
+}
+/* .link {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    margin-bottom: 50px;
+} */
+
+    .account{
+        display: flex;
+        align-items: center;
+        gap: px;
+        background-color: #09B44D;
+        justify-content: space-between;
+        padding: 40px 70px;
+        flex-wrap: wrap;
+    }
+
+    .account img{
+        border-radius: 30px;
+       width: 100%;
+       max-width: 600px;
+       min-width: 300px;
+    }
+    .find{
+        font-size: 40px;
+    }
+
+    .airtime{
+        font-size: 20px;
+        margin-top: 20px;
+    }
+.atm{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 0px 30px;
+    /* background-color: #1F2B6C; */
+    justify-content: space-around;
+}
+.atm img{
+    margin-left: 70px;
+    border-radius: 50px;
+    /* max-width: 600px;
+    min-width: 300px; */
+}
+.look{
+    /* margin-left: 90px; */
+    
+}
+.dd {
+    color: #09B44D;
+    font-size: 40px;
+}
+
+.gg {
+    color: black;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.how{
+    margin-top: 70px;
+    /* margin-left:60px ; */
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-around;
+    background-color: #09B44D;
+    padding: 10px 10px;
+
+    
+   
+}
+
+@keyframes spin {
+    from {
+        transform: translatey(-50px);
+    }
+
+    to {
+        transform: translatey(100px);
+    }
+} 
+
+
+.est{
+    font-size: 50px;
+    /* color:white; */
+}
+
+.car{
+    font-size: 20px;
+    margin-top: 30px;
+    /* color: white; */
+}
+
+.third img{
+    max-width: 400px;
+}
+
+.third{
+    /* margin-right: 30px; */
+    display: flex;
+    justify-content: center;
+}
+.op{
+     animation:spin 2.0sec infinite  ;
+}
+
+.high{
+    color: #09B44D;
+}
+.highd{
+    color: #09B44D;
+}
+.vid{
+    display: flex;
+    margin-top: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+    overflow-x: scroll;
+}
+.h{
+    margin-left: 70px;
+}
+.hi{
+    font-size: 30px;
+}
+
+.custom{
+    /* display: flex; */
+   width: 100%;
+    overflow-x: scroll;
+}
+.cus2{
+    gap: 60px;
+    display: flex;
+}
+
+.cus2:hover{
+    color:white;
+}
+
+.custom:hover{
+    background-color: green;
+}
+
+.multi{
+    display: flex;
+    background-color: #09B44D;
+    flex-wrap: wrap;
+}
+.mul{
+    margin-left: 20px;
+}
+
+.CSOP{
+    height: 100%;
+    width: 100%;
+}
+.ims{
+    display: flex;
+    gap: 40px;
+    overflow-x: scroll;
+    width: 100%;
+}
+
+.ims:hover{
+    background-color: white;
+}
+
+.SOP{
+    font-size: 20px;
+    margin-left: 40px;
+    color: #1F2B6C;
+}
+
+.OP{
+    font-size: 30px;
+    margin-left: 50px;
+    color: #1F2B6C;
+}
+.OPS{
+    font-size:20px ;
+    margin-left: 60px;
+    color: #1F2B6C;
+}
+
+.im{
+    margin-left: 20px;
+}
+
+.des{
+    display: flex;
+    margin-top: 20px;
+}
+.des1{
+    display: flex;
+    flex-wrap: wrap;
+    overflow-x: scroll;
+}
+.de{
+    display: flex;
+}
+
+
+.secdiv{
+    display: flex;
+    gap: 20px;
+    background-color: #09B44D;
+    flex-wrap: wrap;
+}
+
+.sec6{
+    display:flex ;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+

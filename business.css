@@ -1,0 +1,186 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+
+@media(max-width:900px){
+    
+    
+
+}
+
+
+.nav{
+    display: flex;
+    gap: 500px;
+}
+body{
+    overflow-x: hidden;
+}
+.navlink{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-left: 60px;
+}
+.b{
+    font-size: 30px;
+}
+.psa{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+   align-items: center;
+}
+.psa u{
+    color: green;
+}
+.h{
+    color: black;
+    font-size: 20px;
+}
+.c{
+    font-size:20px;
+    color: black;
+}
+
+.frs{
+    display: flex;
+    background-image: url(images/hiiid.png);
+    height: 500px;
+    background-position:right;
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 0, 0, 0.3);
+    overflow-x: scroll;
+}
+.rfs{
+  font-size: 70px; 
+  color:#1F2B6C;
+}
+.fr{
+    margin-left: 50px;
+}
+.fr img{
+    margin: top 90px; ;
+}
+.sf{
+    font-size: 30px;
+    color:#1F2B6C;
+}
+.fr button{
+      background-color: green;
+     color:white;
+     border-radius: 20px;
+     border:none;
+    font-size: 40px;
+}
+
+.dif{
+    display: flex;
+    margin-left: 30px;
+    gap: 50px;
+    margin-top: 90px;
+    flex-wrap: wrap;
+}
+.difsec{
+    display: flex;
+    margin-left: 30px;
+    gap: 50px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.sec h2{
+    font-size: 40px;
+    color: #1F2B6C;
+}
+
+.sec p{
+    font-size: 20px;
+}
+.tbo{
+    text-align: center;
+    font-size: 30px;
+    color:#1F2B6C;
+    margin-top: 300px;
+}
+
+.six{
+    display: flex;
+    gap: 50px;
+    margin-left: 20px;
+    width: 100%;
+    overflow-x: scroll;
+}
+
+.jii{
+    display: flex;
+    gap: 20px;
+    margin-top: 80px;
+    border-radius: 50px;
+    background-color: white;
+    color: #1F2B6C;
+    margin-left: 10px;
+    /* width: 100%; */
+    flex-wrap: wrap;
+}
+
+.josh{
+    border-radius: 20px;
+    background-color:whitesmoke;
+    
+}
+.Ifeanyi{
+    border-radius: 20px;
+    background-color:whitesmoke;
+}
+.Ibrahim{
+    border-radius: 20px;
+    background-color: whitesmoke;
+}
+.philip{
+    font-size: 50px;
+    color: #1F2B6C;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.ind {
+    display: flex;
+    background-color:green;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+}
+
+.ind p{
+    font-size: 70px;
+}
+
+.psaa{
+    display: flex;
+    background-color: #1F2B6C;
+    flex-wrap:wrap ;
+}
+.asp{
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.psa a{
+    text-decoration: none;
+}

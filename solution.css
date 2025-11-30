@@ -1,0 +1,83 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+.inovative{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url(images/sol.png);
+}
+.solutions{
+    font-size: 35px;
+    color: white;
+}
+.in{
+    color:#09B44D ;
+}
+.mode{
+    font-size: 20px;
+    margin-top: 90px;
+    color: white;
+}
+.outspace{
+    margin-left: 20px;
+}
+
+.paymentss{
+    display: flex;
+    gap: 120px;
+    margin-left: 90px;
+    margin-top: 90px;
+    flex-wrap: wrap;
+}
+.payments{
+    display: flex;
+    gap: 120px;
+    margin-left: 90px;
+    margin-top: 90px;
+    flex-wrap: wrap;
+}
+
+.value h1{
+    color:#1F2B6C ;
+    font-size: 30px;
+}
+.value p{
+    font-size: 15px;
+    margin-top: 40px;
+}
+.ind {
+    display: flex;
+    background-color:green;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    margin-top: 30px;
+}
+
+.ind p{
+    font-size: 70px;
+}
+
+.psaa{
+    display: flex;
+    background-color: #1F2B6C;
+    flex-wrap:wrap ;
+    margin-top: 80px;
+}
+.learn{
+     justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+}

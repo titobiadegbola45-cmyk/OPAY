@@ -1,0 +1,235 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+@media(max-width:900px){
+    .pos image{
+        background-color: #1F2B6C;
+    }
+    .full{
+        margin-right: 90px;
+    }
+}
+
+.upgrade{
+    display: flex;
+    font-size: 70px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:#1F2B6C;
+}
+.omonicha{
+    color: #09B44D ;
+}
+.posterm{
+    display:flex;
+    gap: 70px;
+    flex-wrap: wrap;
+    margin-top: 90px;
+}
+.pos{
+    margin-left: 50px;
+}
+.pos h1{
+    font-size: 50px;
+    color: #1F2B6C;
+}
+.pos p{
+    font-size: 30px;
+    color: #1F2B6C;
+}
+.pos ul{
+    font-size: 20px;
+}
+.pos button{
+    font-size: 15px;
+    border-radius: 30px;
+    font-size: 35px;
+    background-color: #09B44D;
+    color: white;
+}
+.paywith{
+    display:flex;
+    gap: 70px;
+    flex-wrap: wrap;
+    margin-top: 80px;
+}
+.transfer{
+    margin-left: 90px;
+    gap: 80px;
+
+}
+.transfer h1{
+    font-size: 50px;
+    color: #1F2B6C;
+}
+.transfer p{
+    font-size: 30px;
+    color: #1F2B6C;
+}
+.transfer ul{
+    font-size: 20px;
+}
+.transfer button{
+    font-size: 15px;
+    border-radius: 30px;
+    font-size: 35px;
+    background-color: #09B44D;
+    color: white;
+}
+.businessapp{
+    display:flex;
+    gap: 70px;
+    flex-wrap: wrap;
+    margin-top: 80px;
+}
+.everyone{
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+    color: #1F2B6C;
+}
+
+.gridDIV{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+        padding: 35px 50px;
+        flex-wrap: wrap;
+    }
+
+    .grida{
+        background-image: url(images/payments4.png);
+        height: 500px;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        flex-wrap: wrap;
+    }
+    .gridb{
+        background-image: url(images/payments5.png);
+        height: 500px;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        flex-wrap: wrap;
+    }
+    .gridc{
+        background-image: url(images/payments6.png);
+        height: 500px;
+         background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+       justify-content: end;
+       flex-wrap: wrap;
+    }
+
+.their{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 50px;
+}
+.their p{
+    margin-top: 30px;
+    font-size: 20px;
+}
+.their h5{
+    font-size:30px ;
+}
+.witha{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+    font-size: 30px;
+    color: #1F2B6C;
+}
+.with{
+    color: #09B44D;
+}
+.and{
+    margin-left:20px;
+    margin-top: 70px;
+    overflow-x: scroll;
+    justify-content: end;
+    align-items: end;
+}
+.handle{
+    color: #1F2B6C;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+}
+
+.realss{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+    border-radius: 30px;
+}
+
+.funds{
+    border-radius: 30px;
+    background-color: wheat:
+    font-size: 25px;
+}
+.insight{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+    color: #1F2B6C;
+}
+
+.of{
+     justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+}
+.learn{
+     justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+}
+
+.ind {
+    display: flex;
+    background-color:green;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+}
+
+.ind p{
+    font-size: 70px;
+}
+
+.psaa{
+    display: flex;
+    background-color: #1F2B6C;
+    flex-wrap:wrap ;
+    margin-top: 80px;
+}
