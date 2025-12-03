@@ -49,8 +49,10 @@ body{
 .sec{
         height:50% ;
         width: 50%;
-        
+       
     }
+
+    
 
     .pr{
         color: #09B44D;
@@ -72,12 +74,13 @@ body{
     gap: 100px;
 }
 
+
 .bcc{
     color: #1F2B6C;
 }
 
 .about {
-    background-image: url(images/brooo.jpg);
+    /* background-image: url(images/brooo.jpg); */
     height: 500px;
     background-position: center;
     background-size: cover;
@@ -88,7 +91,33 @@ body{
     flex-direction: column;
     align-items: start;
     text-align: start;
+     animation: body  8s infinite;
+    
 }
+
+    @keyframes body {
+        0%{
+            background-image: url(images/laugh11.png);
+            /* border-radius: 10%; */
+            transform: translateY(-10px);
+        }
+
+        50%{
+             background-image: url(images/laugh12.png);
+            /* border-radius: 10%; */
+            transform: translateY(10px);
+        }
+
+        100%{
+             background-image: url(images/laugh13.png);
+            /* border-radius: 10%; */
+            transform: translateY(-10px);
+        }
+        
+    }
+
+    
+
 
 @keyframes cont {
     from {
@@ -139,6 +168,7 @@ body{
     justify-content: end;
     flex-direction: column;
     position: inherit;
+
 
 }
 
@@ -261,6 +291,7 @@ body{
     justify-content: space-around;
     background-color: #09B44D;
     padding: 10px 10px;
+    flex-wrap: wrap;
 
     
    
